@@ -1,0 +1,18 @@
+[project]
+name = "job-python-basic"
+type = "job"
+stack = "python"
+template = "basic"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/job-python-basic"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
